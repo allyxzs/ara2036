@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Dairy herd A",
+      "demand": 86,
+      "capacity": 90,
+      "urgency": 5
+    },
+    {
+      "name": "Dairy herd B",
+      "demand": 74,
+      "capacity": 90,
+      "urgency": 3
+    },
+    {
+      "name": "Calf pen",
+      "demand": 38,
+      "capacity": 40,
+      "urgency": 5
+    },
+    {
+      "name": "Pasture group",
+      "demand": 120,
+      "capacity": 150,
+      "urgency": 2
+    },
+    {
+      "name": "Feed alley",
+      "demand": 9.2,
+      "capacity": 10.0,
+      "urgency": 4
+    },
+    {
+      "name": "Water troughs",
+      "demand": 6.5,
+      "capacity": 8.0,
+      "urgency": 3
+    }
+  ]
+}
